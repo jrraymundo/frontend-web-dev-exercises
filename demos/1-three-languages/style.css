@@ -1,0 +1,9 @@
+/* Delete this file's link in index.html to see the page without CSS */
+button {
+  color: white;
+  background-color: #1f4e79;
+  font-size: 24px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+}

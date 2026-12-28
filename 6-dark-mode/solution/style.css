@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #1b2a3d;
+  background-color: #eef4fb;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #1f4e79;
+}
+
+img {
+  border-radius: 50%;
+}
+
+.bio {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.hobbies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #c5d6ea;
+  border-radius: 12px;
+}
+
+.dark {
+  background-color: #123360;
+  color: white;
+}
+
+.dark h1,
+.dark a {
+  color: #8cc4ff;
+}
+
+.dark .card {
+  background-color: #1f4e79;
+  border-color: #4d7fae;
+}

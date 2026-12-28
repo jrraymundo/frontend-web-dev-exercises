@@ -1,0 +1,15 @@
+/* Try: justify-content: center;  justify-content: space-between; */
+.hobbies {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background-color: #1f4e79;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+}

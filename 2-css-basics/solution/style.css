@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #1b2a3d;
+  background-color: #eef4fb;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #1f4e79;
+}
+
+img {
+  border-radius: 50%;
+}
+
+.bio {
+  font-size: 18px;
+  line-height: 1.5;
+}

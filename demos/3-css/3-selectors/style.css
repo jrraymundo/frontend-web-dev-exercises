@@ -1,0 +1,14 @@
+/* Tag: every paragraph */
+p {
+  color: navy;
+}
+
+/* Class: everything with class="card" */
+.card {
+  background-color: lightblue;
+}
+
+/* ID: the one element with this id. It wins over .card */
+#theme-button {
+  background-color: gold;
+}

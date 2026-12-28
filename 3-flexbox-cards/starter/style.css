@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #1b2a3d;
+  background-color: #eef4fb;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #1f4e79;
+}
+
+img {
+  border-radius: 50%;
+}
+
+.bio {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* 1. .hobbies: add display: flex and a gap */
+
+/* 2. .hobbies: remove the bullets with list-style: none and padding: 0 */
+
+/* 3. .card: add a background-color, padding, border and border-radius */
+
+/* 4. .hobbies: add flex-wrap: wrap, then make the window narrow */

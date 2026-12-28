@@ -1,0 +1,13 @@
+body {
+  color: navy;
+  background-color: #eef4fb;
+  font-family: Arial, sans-serif;
+  max-width: 640px;
+}
+
+.box {
+  font-size: 18px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+}

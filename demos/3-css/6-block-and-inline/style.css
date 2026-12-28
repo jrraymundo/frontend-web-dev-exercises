@@ -1,0 +1,11 @@
+/* The background shows how much space each element takes */
+h1,
+p {
+  background-color: lightblue;
+}
+
+a,
+strong,
+span {
+  background-color: gold;
+}
